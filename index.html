@@ -52,50 +52,7 @@
 
     <!-- Hero Section -->
     <section id="hero" class="section hero">
-      <!-- Floating Code Panels -->
-      <div class="hero-code-panel hero-code-left">
-        <div class="code-panel-header">
-          <div class="code-dots">
-            <span class="code-dot dot-red"></span>
-            <span class="code-dot dot-yellow"></span>
-            <span class="code-dot dot-green"></span>
-          </div>
-          <span class="code-panel-label">frontend.tsx</span>
-        </div>
-        <pre class="code-panel-body"><code><span class="code-keyword">const</span> <span class="code-func">App</span> = () => {
-  <span class="code-keyword">const</span> [data, setData] = 
-    <span class="code-func">useState</span>(<span class="code-string">null</span>);
 
-  <span class="code-keyword">return</span> (
-    <span class="code-tag">&lt;Dashboard</span>
-      <span class="code-attr">data</span>={data}
-      <span class="code-attr">theme</span>=<span class="code-string">"dark"</span>
-    <span class="code-tag">/&gt;</span>
-  );
-};</code></pre>
-      </div>
-
-      <div class="hero-code-panel hero-code-right">
-        <div class="code-panel-header">
-          <div class="code-dots">
-            <span class="code-dot dot-red"></span>
-            <span class="code-dot dot-yellow"></span>
-            <span class="code-dot dot-green"></span>
-          </div>
-          <span class="code-panel-label">server.ts</span>
-        </div>
-        <pre class="code-panel-body"><code><span class="code-keyword">app</span>.<span class="code-func">get</span>(<span class="code-string">"/api/data"</span>, 
-  <span class="code-keyword">async</span> (req, res) => {
-  <span class="code-keyword">const</span> result = <span class="code-keyword">await</span> 
-    db.<span class="code-func">query</span>(<span class="code-string">`SELECT *
-    FROM users`</span>);
-
-  res.<span class="code-func">json</span>({ 
-    <span class="code-attr">success</span>: <span class="code-string">true</span>,
-    data: result 
-  });
-});</code></pre>
-      </div>
 
       <!-- Floating Tech Badges -->
       <div class="floating-badge badge-1 fade-up delay-4">

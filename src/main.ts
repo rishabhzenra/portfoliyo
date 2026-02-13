@@ -321,6 +321,8 @@ function initActiveNav() {
   sections.forEach((section) => observer.observe(section));
 }
 
+import { initCodeTrails } from './codeTrail';
+
 // ===== INIT =====
 document.addEventListener('DOMContentLoaded', () => {
   initStarfield();
@@ -329,4 +331,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initStatCounters();
   initActiveNav();
+  initCodeTrails();
 });
