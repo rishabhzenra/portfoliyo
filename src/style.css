@@ -276,6 +276,40 @@ button,
   padding: 0 clamp(1.5rem, 5vw, 3.5rem);
 }
 
+/* Center about and all lower sections (laptop & phone) */
+#about .container,
+#skills .container,
+#experience .container,
+#projects .container,
+#certifications .container,
+#interests .container,
+#contact .container {
+  text-align: center;
+}
+
+#about .section-title,
+#skills .section-title,
+#experience .section-title,
+#projects .section-title,
+#certifications .section-title,
+#interests .section-title,
+#contact .section-title {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#about .section-title::after,
+#skills .section-title::after,
+#experience .section-title::after,
+#projects .section-title::after,
+#certifications .section-title::after,
+#interests .section-title::after,
+#contact .section-title::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
 .section-title {
   font-family: var(--font-display);
   font-size: clamp(1.5rem, 3vw, 1.9rem);
@@ -1572,7 +1606,7 @@ section:nth-of-type(3n+1) .section-code-decor {
 
 /* ===== CONTACT ===== */
 .contact-container {
-  text-align: left;
+  text-align: center;
 }
 
 .contact-desc {
