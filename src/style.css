@@ -1259,6 +1259,8 @@ section:nth-of-type(3n+1) .section-code-decor {
   border-radius: 14px;
   padding: 1.3rem;
   transition: all 0.4s var(--ease);
+  height: 100%;
+  /* Ensure full height */
 }
 
 .skill-category:hover {
@@ -1419,6 +1421,8 @@ section:nth-of-type(3n+1) .section-code-decor {
   flex-direction: column;
   position: relative;
   overflow: hidden;
+  height: 100%;
+  /* Ensure full height */
 }
 
 .project-card::before {
@@ -1506,28 +1510,34 @@ section:nth-of-type(3n+1) .section-code-decor {
 /* ===== CERTIFICATIONS ===== */
 .certs-grid {
   display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1.5rem;
   align-items: center;
+  justify-content: center;
+  margin: 0 auto;
 }
 
 .cert-card {
   display: flex;
+  flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 1rem;
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: 14px;
-  padding: 1.1rem 1.3rem;
+  padding: 1.5rem;
   transition: all 0.4s var(--ease);
-  justify-content: center;
   text-align: center;
+  aspect-ratio: 1;
+  width: 220px;
 }
 
 .cert-card:hover {
   border-color: var(--border-hover);
   background: var(--bg-card-hover);
-  transform: translateX(4px);
+  transform: translateY(-5px);
 }
 
 .cert-icon {
@@ -1555,6 +1565,8 @@ section:nth-of-type(3n+1) .section-code-decor {
   grid-template-columns: repeat(3, 1fr);
   gap: 0.85rem;
   max-width: 650px;
+  margin: 0 auto;
+  /* Center interests grid */
 }
 
 .interest-card {
