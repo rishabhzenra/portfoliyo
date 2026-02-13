@@ -530,14 +530,16 @@ button,
     0 0 40px rgba(124, 58, 237, 0.06),
     inset 0 1px 0 rgba(255, 255, 255, 0.03);
   z-index: 2;
-  opacity: 0 !important;
+  opacity: 0.4;
   pointer-events: auto;
-  transition: opacity 0.5s var(--ease);
+  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
 }
 
 .hero-code-panel:hover,
 .section-code-decor:hover {
-  opacity: 0.5 !important;
+  opacity: 0.9;
+  transform: scale(1.05) rotate(0deg) !important;
+  z-index: 10;
 }
 
 .hero-code-panel:hover {
@@ -549,14 +551,14 @@ button,
 
 .hero-code-left {
   bottom: 5%;
-  left: clamp(2rem, 5vw, 8%);
-  transform: none;
+  left: 5%;
+  transform: rotate(-6deg);
 }
 
 .hero-code-right {
-  bottom: 5%;
-  right: clamp(2rem, 5vw, 8%);
-  transform: none;
+  bottom: -15%;
+  right: 5%;
+  transform: rotate(6deg);
 }
 
 /* Code panels are now static */
@@ -895,9 +897,16 @@ button,
   border-radius: 10px;
   overflow: hidden;
   z-index: 0;
-  opacity: 0 !important;
+  opacity: 0.4;
+  /* Visible but faded */
   pointer-events: auto;
-  transition: opacity 0.5s var(--ease);
+  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+}
+
+.section-code-decor:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+  z-index: 10;
 }
 
 .section-code-right {
